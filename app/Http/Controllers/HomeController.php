@@ -15,20 +15,8 @@ class HomeController extends Controller
      */
     public function index(Request $request): Response
     {
-        // Validate that productCode is provided
-        $validator = \Illuminate\Support\Facades\Validator::make($request->query(), [
-            'productCode' => 'required|string',
-        ]);
-
-        if ($validator->fails()) {
-            // Return the page with validation errors and no data
-            return Inertia::render('Home', [
-                'entries' => [],
-                'errors' => $validator->errors()->toArray(),
-            ]);
-        }
-
-        $productCode = $validator->validated()['productCode'];
+        // Use BTC-USD as the default product code when none is provided
+        $productCode = $request->query('productCode', 'BTC-USD');
 
         $since = CarbonImmutable::now()->subHours(5);
 

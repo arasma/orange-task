@@ -136,7 +136,7 @@ onBeforeUnmount(() => {
           <code class="rounded bg-black/5 px-1 py-0.5 text-xs dark:bg:white/10">php artisan schedule:work</code>
         </span>
                 <span v-else>
-          Live Bid (green) and Ask (red) over time.
+          Live Bid (red) and Ask (green) over time.
         </span>
             </p>
         </div>

@@ -25,6 +25,8 @@ There are TODO comments throughout the code.
 2. `php artisan app:install`
 3. Fill in your database connection info into the `.env` file (`DB_CONNECTION, DB_HOST, DB_PORT, DB_DATABASE, DB_USERNAME, DB_PASSWORD`). If the installer created the .env file for you, edit it and then re-run the install command if needed.
 4. rerun `php artisan app:install`
+5. run the server `composer run dev` or use your favorite web server
+
 ## Usage
 
 - Run the scheduler to start fetching Coinbase Order book data: `php artisan schedule:work`
